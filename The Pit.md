@@ -1,1 +1,0 @@
-The Pit is a large hole north of [[Aurigo]] which canonically houses [[Hestia (Country)|Hestia]]'s resources. It functions as a central storage for the server's shared resources.
