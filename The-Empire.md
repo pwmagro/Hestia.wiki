@@ -1,0 +1,3 @@
+The Empire worships [[Hestia|Hestia (God)]] on the surface, but just like the Roman Empire adapted Christianity to suit their needs, the Empire has turned it into worship of the Capital (the "Hearth") and about bringing the superior hearth to all of the world. This means that while the Empire worships Hestia, it is really a ploy to gain power.
+
+[[The Rebels]] are citizens of the Empire who have settled outside of the Empire's borders and established their own nation.
