@@ -1,0 +1,1 @@
+Hestia is the Greek goddess of the home and the hearth. She is the namesake of the Hestia community, the nation of [[Hestia|Hestia (Country)]] on the SMP server, and the goddess worshipped by the same country.
