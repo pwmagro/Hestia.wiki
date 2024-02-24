@@ -1,0 +1,1 @@
+Dragon Drops Elytra and Egg is a datapack which causes the Ender Dragon to drop an extra egg and a pair of elytra when killed.

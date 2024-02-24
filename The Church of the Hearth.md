@@ -1,0 +1,1 @@
+The Church of the Hearth is an overworld religion that worships [[Hestia (God)]] and is the official religion of [[Hestia (Country)]]. The Church believes that fire can bring good to the world when used responsibly. They are currently engaged in a war against [[The Cult of the Nether]], who wish to use fire to bring the Wither to the Overworld.

@@ -1,0 +1,1 @@
+Wandering Trader Microblocks is a datapack that adds several microblock trades to Wandering Traders. Microblocks are player heads textured to look like each of the vanilla Minecraft blocks. Traders will always charge one emerald and one block for 8 corresponding microblocks. Trades are random, and vary with each trader.

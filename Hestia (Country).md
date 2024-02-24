@@ -1,0 +1,3 @@
+Hestia is the home country of each member of Hestia. The country features two main religions. [[The Church of the Hearth]], which worships the goddess [[Hestia (God)|Hestia]] and the good nature of fire, and [[The Cult of the Nether]], which uses fire's power for evil.
+
+The country of Hestia is in a constant battle, attempting to prevent the Cult of the Nether from bringing the Wither into the overworld. While the Cult has been unsuccessful, they have harnessed the power of fire to create portals, which they use as their pain method of fast transport throughout Hestia.

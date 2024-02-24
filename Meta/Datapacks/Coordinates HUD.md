@@ -1,0 +1,1 @@
+Coordinates HUD is a toggleable datapack that displays the player's coordinates and the current world time in the subtitle bar. The HUD can be toggled with `/trigger ch_toggle`.

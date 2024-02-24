@@ -1,0 +1,1 @@
+The Nether Hub is a system of tunnels at y-level 100 in the Nether. It is the main system by which [[The Cult of the Nether]] travels.

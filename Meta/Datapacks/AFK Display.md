@@ -1,0 +1,1 @@
+AFK Display is a datapack that marks a player as "AFK" when they have not moved in a set period of time. It doesn't work.

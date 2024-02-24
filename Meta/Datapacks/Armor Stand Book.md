@@ -1,0 +1,1 @@
+Armor Stand Book is a datapack that allows for the creation of highly customized armor stands, allow for the modification of position, poses, size, and wearables.

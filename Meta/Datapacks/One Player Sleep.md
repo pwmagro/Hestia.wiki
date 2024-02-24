@@ -1,0 +1,1 @@
+One Player Sleep is a datapack which changes the sleeping requirement for skipping night from all players to only one.

@@ -1,0 +1,1 @@
+Bee Hive Lore is a datapack which adds the details of a bee hive to its tooltip.

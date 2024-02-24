@@ -1,0 +1,1 @@
+Anti-Enderman Grief is a datapack which prevents Endermen from breaking or placing blocks.

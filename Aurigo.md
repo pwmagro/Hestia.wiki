@@ -1,0 +1,1 @@
+Aurigo is a town located at the world spawn in central [[Hestia (Country)|Hestia]]. It is a humble village, though it features a library, hotel, and several restaurants. Due to its central location, Aurigo houses [[The Pit]], where the vast majority of Hestia's resources are stored.

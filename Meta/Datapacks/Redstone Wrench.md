@@ -1,0 +1,1 @@
+Redstone Wrench is a datapack which adds a "Redstone Wrench" tool. The tool can be used to rotate redstone components and glazed terracotta after they have been placed.

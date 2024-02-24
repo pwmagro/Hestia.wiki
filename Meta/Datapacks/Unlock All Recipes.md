@@ -1,0 +1,1 @@
+Unlock All Recipes is a datapack which automatically adds all recipes to the crafting book.

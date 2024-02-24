@@ -1,0 +1,1 @@
+Cat's House is located in [[Aurigo]]. It is made of mushroom.

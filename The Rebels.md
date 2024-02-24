@@ -1,0 +1,1 @@
+The Rebels - who have settled foreign lands for [[The Empire]] - have become tired of the Empire's use of the Hearth, and think the religion has become meaningless as its real meaning has become so vague. The Rebel faction rejects Imperial ideals and want to build their nation on commerce, individualism and secularism.
